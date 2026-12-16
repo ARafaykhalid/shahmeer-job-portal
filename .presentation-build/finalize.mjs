@@ -1,0 +1,6 @@
+import {finalizePresentation} from 'file:///C:/Users/rocky/.codex/plugins/cache/openai-primary-runtime/presentations/26.1215.10338/skills/presentations/container_tools/artifact_tool_utils.mjs';
+const workspaceDir='C:/Users/rocky/OneDrive/Documents/GitHub/shahmeer-job-portal';
+const skill='C:/Users/rocky/.codex/plugins/cache/openai-primary-runtime/presentations/26.1215.10338/skills/presentations';
+const runtime='C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1215-218-0_26.1215.218.0_x64__3k8sg7r9htsxt/dependencies';
+const result=await finalizePresentation({workspaceDir,candidatePath:workspaceDir+'/.presentation-build/candidate.pptx',finalPath:workspaceDir+'/Goodwork-Job-Portal.pptx',pythonExecutable:runtime+'/python/python.exe',integrityValidatorPath:skill+'/container_tools/inspect_presentation_package_integrity.py',layoutValidatorPath:skill+'/container_tools/inspect_presentation_layout_geometry.py',layoutArgs:['--expected-slide-size-emu','12192000,6858000','--validate-bullet-geometry'],explicitTotalSlideCount:6,requiredNativeTableOwnerSlides:[],fontPolicy:{basis:'design',families:['Arial']},verifyArtifactToolImport:true,receiptPath:workspaceDir+'/.presentation-build/validation.json'});
+console.log(JSON.stringify(result));

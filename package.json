@@ -1,0 +1,28 @@
+{
+  "name": "goodwork-job-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple job portal built with Express, MongoDB, and vanilla JavaScript.",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "seed": "node scripts/seed.js",
+    "check": "node --check app.js && node --check lib/db.js && node --check public/app.js && node --check scripts/seed.js && node --check scripts/seed-demo.js && node --check scripts/seed-large.js && node --check tests/integration.test.js",
+    "test:integration": "node tests/integration.test.js",
+    "seed:demo": "node scripts/seed-demo.js",
+    "seed:large": "node scripts/seed-large.js"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.13.0"
+  }
+}
